@@ -2,64 +2,64 @@
 # This file is distributed under the same license as the Disciple.Tools - Dashboard plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: Disciple.Tools - Dashboard 1.5.1\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/disciple-tools-dashboard\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-01-14T07:46:32+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-03T09:19:27+00:00\n"
+"Project-Id-Version: Disciple.Tools - Dashboard 1.5.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/disciple-tools-dashboard\n"
 "X-Domain: disciple-tools-dashboard\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
-#: disciple-tools-dashboard.php:219
+#: disciple-tools-dashboard.php:218
 msgid "Your Apps"
 msgstr ""
 
-#: disciple-tools-dashboard.php:224
+#: disciple-tools-dashboard.php:223
 msgid "Active Contacts"
 msgstr ""
 
-#: disciple-tools-dashboard.php:225
+#: disciple-tools-dashboard.php:224
 msgid "Update Needed"
 msgstr ""
 
-#: disciple-tools-dashboard.php:226
+#: disciple-tools-dashboard.php:225
 msgid "Pending Contacts"
 msgstr ""
 
-#: disciple-tools-dashboard.php:227
+#: disciple-tools-dashboard.php:226
 msgid "Contact Workload"
 msgstr ""
 
-#: disciple-tools-dashboard.php:228
+#: disciple-tools-dashboard.php:227
 msgid "Activity"
 msgstr ""
 
-#: disciple-tools-dashboard.php:233
+#: disciple-tools-dashboard.php:232
 msgid "Faith Milestone Totals"
 msgstr ""
 
-#: disciple-tools-dashboard.php:237
+#: disciple-tools-dashboard.php:236
 msgid "Seeker Path Progress"
 msgstr ""
 
-#: disciple-tools-dashboard.php:241
+#: disciple-tools-dashboard.php:240
 msgid "Personal Benchmarks"
 msgstr ""
 
-#: disciple-tools-dashboard.php:245
+#: disciple-tools-dashboard.php:244
 msgid "Tasks"
 msgstr ""
 
-#: disciple-tools-dashboard.php:322
-#: disciple-tools-dashboard.php:333
+#: disciple-tools-dashboard.php:320
+#: disciple-tools-dashboard.php:331
 msgid "Whoah, partner!"
 msgstr ""
 
-#: disciple-tools-dashboard.php:345
+#: disciple-tools-dashboard.php:343
 msgid "Method does not exist."
 msgstr ""
 
