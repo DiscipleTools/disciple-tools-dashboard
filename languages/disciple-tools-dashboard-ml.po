@@ -3,9 +3,10 @@ msgstr ""
 "Project-Id-Version: Disciple Tools Plugins\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/disciple-tools-"
 "dashboard\n"
-"POT-Creation-Date: 2026-01-13T14:59:20+00:00\n"
-"PO-Revision-Date: 2022-11-09 08:32+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"POT-Creation-Date: 2026-12-03T09:19:27+00:00\n"
+"PO-Revision-Date: 2026-01-14 07:44+0000\n"
+"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
+"memory@weblate.org>\n"
 "Language-Team: Malayalam <https://translate.disciple.tools/projects/disciple-"
 "tools/disciple-tools-dashboard/ml/>\n"
 "Language: ml\n"
@@ -13,49 +14,53 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.14.1\n"
+"X-Generator: Weblate 5.15.1\n"
 
-#: disciple-tools-dashboard.php:217
+#: disciple-tools-dashboard.php:218
+msgid "Your Apps"
+msgstr "നിങ്ങളുടെ അപ്ലിക്കേഷനുകൾ"
+
+#: disciple-tools-dashboard.php:223
 msgid "Active Contacts"
 msgstr "സജീവ കോൺടാക്റ്റുകൾ"
 
-#: disciple-tools-dashboard.php:218
+#: disciple-tools-dashboard.php:224
 msgid "Update Needed"
 msgstr "അപ്‌ഡേറ്റ് ആവശ്യമാണ്"
 
-#: disciple-tools-dashboard.php:219
+#: disciple-tools-dashboard.php:225
 msgid "Pending Contacts"
 msgstr "കോൺ‌ടാക്റ്റുകൾ തീർപ്പുകൽപ്പിച്ചിട്ടില്ല"
 
-#: disciple-tools-dashboard.php:220
+#: disciple-tools-dashboard.php:226
 msgid "Contact Workload"
 msgstr "ജോലിഭാരവുമായി ബന്ധപ്പെടുക"
 
-#: disciple-tools-dashboard.php:221
+#: disciple-tools-dashboard.php:227
 msgid "Activity"
 msgstr "പ്രവർത്തനം"
 
-#: disciple-tools-dashboard.php:226
+#: disciple-tools-dashboard.php:232
 msgid "Faith Milestone Totals"
 msgstr "വിശ്വാസം നാഴികക്കല്ലുകൾ ആകെ"
 
-#: disciple-tools-dashboard.php:230
+#: disciple-tools-dashboard.php:236
 msgid "Seeker Path Progress"
 msgstr "അന്വേഷകന്റെ പാത പുരോഗതി"
 
-#: disciple-tools-dashboard.php:234
+#: disciple-tools-dashboard.php:240
 msgid "Personal Benchmarks"
 msgstr "വ്യക്തിഗത ബെഞ്ച്മാർക്കുകൾ"
 
-#: disciple-tools-dashboard.php:238
+#: disciple-tools-dashboard.php:244
 msgid "Tasks"
 msgstr "ചുമതലകൾ"
 
-#: disciple-tools-dashboard.php:315 disciple-tools-dashboard.php:326
+#: disciple-tools-dashboard.php:320 disciple-tools-dashboard.php:331
 msgid "Whoah, partner!"
 msgstr "ഓ, പങ്കാളി!"
 
-#: disciple-tools-dashboard.php:338
+#: disciple-tools-dashboard.php:343
 msgid "Method does not exist."
 msgstr "രീതി നിലവിലില്ല."
 
@@ -124,26 +129,6 @@ msgstr "കൂടുതൽ"
 msgid "Less"
 msgstr "കുറവ്"
 
-#: includes/template-admin.php:12
-msgid "Choose the default dashboard layout for new users."
-msgstr "പുതിയ ഉപയോക്താക്കൾക്കായി ഡിഫോൾട്ട് ഡാഷ്ബോർഡ് ലേഔട്ട് തിരഞ്ഞെടുക്കുക."
-
-#: includes/template-admin.php:16
-msgid "ACTIVE TILES"
-msgstr "സജീവ ടൈലുകൾ"
-
-#: includes/template-admin.php:34
-msgid "Hide"
-msgstr "മറയ്ക്കുക"
-
-#: includes/template-admin.php:45
-msgid "HIDDEN TILES"
-msgstr "മറഞ്ഞിരിക്കുന്ന ടൈലുകൾ"
-
-#: includes/template-admin.php:60
-msgid "Show"
-msgstr "കാണിക്കുക"
-
 #: includes/template-parts/tile.php:27
 msgid "Back"
 msgstr "തിരികെ"
@@ -179,3 +164,18 @@ msgstr "നിങ്ങളുടെ സജീവ കോൺ‌ടാക്റ്�
 #: includes/tiles/seeker-path-progress/template.php:7
 msgid "No data to show yet. You have no active contacts"
 msgstr "ഇതുവരെ കാണിക്കാൻ ഡാറ്റയൊന്നുമില്ല. നിങ്ങൾക്ക് സജീവ കോൺടാക്റ്റുകളൊന്നുമില്ല"
+
+#~ msgid "Choose the default dashboard layout for new users."
+#~ msgstr "പുതിയ ഉപയോക്താക്കൾക്കായി ഡിഫോൾട്ട് ഡാഷ്ബോർഡ് ലേഔട്ട് തിരഞ്ഞെടുക്കുക."
+
+#~ msgid "ACTIVE TILES"
+#~ msgstr "സജീവ ടൈലുകൾ"
+
+#~ msgid "Hide"
+#~ msgstr "മറയ്ക്കുക"
+
+#~ msgid "HIDDEN TILES"
+#~ msgstr "മറഞ്ഞിരിക്കുന്ന ടൈലുകൾ"
+
+#~ msgid "Show"
+#~ msgstr "കാണിക്കുക"
