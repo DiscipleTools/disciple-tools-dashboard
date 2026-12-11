@@ -605,6 +605,11 @@ class DT_Dashboard_Plugin_Endpoints
     public function get_tile( WP_REST_Request $request ) {
         $tiles = new DT_Dashboard_Plugin_Tiles();
         $params = $request->get_query_params();
-        return $tiles->find( $params['tile_handle'] )->to_json();
+        $handle = $params['tile_handle'] ?? '';
+        $all = $tiles->all();
+        if ( !is_string( $handle ) || !isset( $all[ $handle ] ) ) {
+            return new WP_Error( __FUNCTION__, 'Tile not found', [ 'status' => 404 ] );
+        }
+        return $all[ $handle ]->to_json();
     }
 }
