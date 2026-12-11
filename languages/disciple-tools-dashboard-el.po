@@ -5,9 +5,10 @@ msgstr ""
 "Project-Id-Version: Disciple.Tools - Dashboard 1.1.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/disciple-tools-"
 "dashboard\n"
-"POT-Creation-Date: 2026-01-13T14:59:20+00:00\n"
-"PO-Revision-Date: 2025-05-12 02:00+0000\n"
-"Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
+"POT-Creation-Date: 2026-12-11T10:15:40+00:00\n"
+"PO-Revision-Date: 2026-01-14 07:44+0000\n"
+"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
+"memory@weblate.org>\n"
 "Language-Team: Greek <https://translate.disciple.tools/projects/disciple-"
 "tools/disciple-tools-dashboard/el/>\n"
 "Language: el\n"
@@ -15,50 +16,54 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.11.4\n"
+"X-Generator: Weblate 5.15.1\n"
 "X-Domain: disciple-tools-dashboard\n"
 
-#: disciple-tools-dashboard.php:217
+#: disciple-tools-dashboard.php:218
+msgid "Your Apps"
+msgstr "Οι Εφαρμογές Σας"
+
+#: disciple-tools-dashboard.php:223
 msgid "Active Contacts"
 msgstr "Ενεργές Επαφές"
 
-#: disciple-tools-dashboard.php:218
+#: disciple-tools-dashboard.php:224
 msgid "Update Needed"
 msgstr "Χρειάζεται Ενημέρωση"
 
-#: disciple-tools-dashboard.php:219
+#: disciple-tools-dashboard.php:225
 msgid "Pending Contacts"
 msgstr "Εκκρεμείς Επαφές"
 
-#: disciple-tools-dashboard.php:220
+#: disciple-tools-dashboard.php:226
 msgid "Contact Workload"
 msgstr "Φόρτος Εργασίας Επαφών"
 
-#: disciple-tools-dashboard.php:221
+#: disciple-tools-dashboard.php:227
 msgid "Activity"
 msgstr "Δραστηριότητα"
 
-#: disciple-tools-dashboard.php:226
+#: disciple-tools-dashboard.php:232
 msgid "Faith Milestone Totals"
 msgstr "Σύνολα Ορόσημων Πίστεως"
 
-#: disciple-tools-dashboard.php:230
+#: disciple-tools-dashboard.php:236
 msgid "Seeker Path Progress"
 msgstr "Πρόοδος Διαδρομής Αναζητητή"
 
-#: disciple-tools-dashboard.php:234
+#: disciple-tools-dashboard.php:240
 msgid "Personal Benchmarks"
 msgstr "Προσωπικά Σημεία Αναφοράς"
 
-#: disciple-tools-dashboard.php:238
+#: disciple-tools-dashboard.php:244
 msgid "Tasks"
 msgstr "Εργασίες"
 
-#: disciple-tools-dashboard.php:315 disciple-tools-dashboard.php:326
+#: disciple-tools-dashboard.php:320 disciple-tools-dashboard.php:331
 msgid "Whoah, partner!"
 msgstr "Ουάου, συνεργάτη!"
 
-#: disciple-tools-dashboard.php:338
+#: disciple-tools-dashboard.php:343
 msgid "Method does not exist."
 msgstr "Η μέθοδος δεν υπάρχει."
 
@@ -71,81 +76,61 @@ msgstr "Πίνακας Ελέγχου"
 msgid "%s days since last update"
 msgstr "%s ημέρες από την τελευταία ενημέρωση"
 
-#: includes/rest-api.php:529
+#: includes/rest-api.php:533
 msgid "Accept"
 msgstr "Αποδοχή"
 
-#: includes/rest-api.php:530
+#: includes/rest-api.php:534
 msgid "Decline"
 msgstr "Απόρριψη"
 
-#: includes/rest-api.php:531
+#: includes/rest-api.php:535
 msgid "# Contacts Assigned"
 msgstr "# Ανατεθειμένες Επαφές"
 
-#: includes/rest-api.php:532
+#: includes/rest-api.php:536
 msgid "# First Meetings"
 msgstr "# Πρώτες Συναντήσεις"
 
-#: includes/rest-api.php:533
+#: includes/rest-api.php:537
 msgid "# Faith milestones"
 msgstr "# Ορόσημα Πίστεως"
 
-#: includes/rest-api.php:534
+#: includes/rest-api.php:538
 msgid "Hurray! You are caught up."
 msgstr "Μπράβο! Είστε ενημερωμένοι."
 
-#: includes/rest-api.php:535
+#: includes/rest-api.php:539
 msgid "remove"
 msgstr "αφαίρεση"
 
-#: includes/rest-api.php:536
+#: includes/rest-api.php:540
 msgid "mark as complete"
 msgstr "σήμανση ως ολοκληρωμένου"
 
-#: includes/rest-api.php:537
+#: includes/rest-api.php:541
 msgid "No task created"
 msgstr "Δεν δημιουργήθηκε εργασία"
 
-#: includes/rest-api.php:538
+#: includes/rest-api.php:542
 msgid "Reminder"
 msgstr "Υπενθύμιση"
 
-#: includes/rest-api.php:539
+#: includes/rest-api.php:543
 msgid "No note set"
 msgstr "Δεν υπάρχει σημείωση"
 
-#: includes/rest-api.php:540
+#: includes/rest-api.php:544
 msgid "See all"
 msgstr "Εμφάνιση όλων"
 
-#: includes/rest-api.php:541
+#: includes/rest-api.php:545
 msgid "more"
 msgstr "περισσότερα"
 
-#: includes/rest-api.php:542
+#: includes/rest-api.php:546
 msgid "Less"
 msgstr "Λιγότερα"
-
-#: includes/template-admin.php:12
-msgid "Choose the default dashboard layout for new users."
-msgstr "Επιλέξτε την προεπιλεγμένη διάταξη πίνακα ελέγχου για νέους χρήστες."
-
-#: includes/template-admin.php:16
-msgid "ACTIVE TILES"
-msgstr "ΕΝΕΡΓΑ ΠΛΑΚΙΔΙΑ"
-
-#: includes/template-admin.php:34
-msgid "Hide"
-msgstr "Απόκρυψη"
-
-#: includes/template-admin.php:45
-msgid "HIDDEN TILES"
-msgstr "ΚΡΥΜΜΕΝΑ ΠΛΑΚΙΔΙΑ"
-
-#: includes/template-admin.php:60
-msgid "Show"
-msgstr "Εμφάνιση"
 
 #: includes/template-parts/tile.php:27
 msgid "Back"
@@ -182,3 +167,19 @@ msgstr "Ορόσημα στις ενεργές επαφές σας"
 #: includes/tiles/seeker-path-progress/template.php:7
 msgid "No data to show yet. You have no active contacts"
 msgstr "Δεν υπάρχουν δεδομένα ακόμα. Δεν έχετε ενεργές επαφές"
+
+#~ msgid "Choose the default dashboard layout for new users."
+#~ msgstr ""
+#~ "Επιλέξτε την προεπιλεγμένη διάταξη πίνακα ελέγχου για νέους χρήστες."
+
+#~ msgid "ACTIVE TILES"
+#~ msgstr "ΕΝΕΡΓΑ ΠΛΑΚΙΔΙΑ"
+
+#~ msgid "Hide"
+#~ msgstr "Απόκρυψη"
+
+#~ msgid "HIDDEN TILES"
+#~ msgstr "ΚΡΥΜΜΕΝΑ ΠΛΑΚΙΔΙΑ"
+
+#~ msgid "Show"
+#~ msgstr "Εμφάνιση"

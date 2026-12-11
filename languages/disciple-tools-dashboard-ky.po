@@ -5,10 +5,9 @@ msgstr ""
 "Project-Id-Version: Disciple.Tools - Dashboard 1.4.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/disciple-tools-"
 "dashboard\n"
-"POT-Creation-Date: 2026-01-13T14:59:20+00:00\n"
-"PO-Revision-Date: 2026-01-13 00:04+0000\n"
-"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
-"memory@weblate.org>\n"
+"POT-Creation-Date: 2026-12-11T10:15:40+00:00\n"
+"PO-Revision-Date: 2026-01-14 07:53+0000\n"
+"Last-Translator: Corsacca <translator@disciple.tools>\n"
 "Language-Team: Kyrgyz <https://translate.disciple.tools/projects/disciple-"
 "tools/disciple-tools-dashboard/ky/>\n"
 "Language: ky\n"
@@ -19,47 +18,51 @@ msgstr ""
 "X-Generator: Weblate 5.15.1\n"
 "X-Domain: disciple-tools-dashboard\n"
 
-#: disciple-tools-dashboard.php:217
+#: disciple-tools-dashboard.php:218
+msgid "Your Apps"
+msgstr "Сиздин колдонмолоруңуз"
+
+#: disciple-tools-dashboard.php:223
 msgid "Active Contacts"
 msgstr "Активдүү байланыштар"
 
-#: disciple-tools-dashboard.php:218
+#: disciple-tools-dashboard.php:224
 msgid "Update Needed"
 msgstr "Жаңыртуу керек"
 
-#: disciple-tools-dashboard.php:219
+#: disciple-tools-dashboard.php:225
 msgid "Pending Contacts"
 msgstr "Күтүүдөгү байланыштар"
 
-#: disciple-tools-dashboard.php:220
+#: disciple-tools-dashboard.php:226
 msgid "Contact Workload"
 msgstr "Байланыш жүктөмү"
 
-#: disciple-tools-dashboard.php:221
+#: disciple-tools-dashboard.php:227
 msgid "Activity"
 msgstr "Ишмердик"
 
-#: disciple-tools-dashboard.php:226
+#: disciple-tools-dashboard.php:232
 msgid "Faith Milestone Totals"
 msgstr "Ишеним этаптарынын жыйындысы"
 
-#: disciple-tools-dashboard.php:230
+#: disciple-tools-dashboard.php:236
 msgid "Seeker Path Progress"
 msgstr "Издөөчүнүн жолундагы өнүгүү"
 
-#: disciple-tools-dashboard.php:234
+#: disciple-tools-dashboard.php:240
 msgid "Personal Benchmarks"
 msgstr "Жеке көрсөткүчтөр"
 
-#: disciple-tools-dashboard.php:238
+#: disciple-tools-dashboard.php:244
 msgid "Tasks"
 msgstr "Тапшырмалар"
 
-#: disciple-tools-dashboard.php:315 disciple-tools-dashboard.php:326
+#: disciple-tools-dashboard.php:320 disciple-tools-dashboard.php:331
 msgid "Whoah, partner!"
 msgstr "Ой, өнөктөш!"
 
-#: disciple-tools-dashboard.php:338
+#: disciple-tools-dashboard.php:343
 msgid "Method does not exist."
 msgstr "Ыкма жок."
 
@@ -72,82 +75,61 @@ msgstr "Башкаруу панели"
 msgid "%s days since last update"
 msgstr "Акыркы жаңыртуудан бери %s күн"
 
-#: includes/rest-api.php:529
+#: includes/rest-api.php:533
 msgid "Accept"
 msgstr "Кабыл алуу"
 
-#: includes/rest-api.php:530
+#: includes/rest-api.php:534
 msgid "Decline"
 msgstr "Баш тартуу"
 
-#: includes/rest-api.php:531
+#: includes/rest-api.php:535
 msgid "# Contacts Assigned"
 msgstr "# Дайындалган байланыштар"
 
-#: includes/rest-api.php:532
+#: includes/rest-api.php:536
 msgid "# First Meetings"
 msgstr "# Биринчи жолугушуулар"
 
-#: includes/rest-api.php:533
+#: includes/rest-api.php:537
 msgid "# Faith milestones"
 msgstr "# Ишеним этаптары"
 
-#: includes/rest-api.php:534
+#: includes/rest-api.php:538
 msgid "Hurray! You are caught up."
 msgstr "Ура! Бардык тапшырмалар аткарылды."
 
-#: includes/rest-api.php:535
+#: includes/rest-api.php:539
 msgid "remove"
 msgstr "алып салуу"
 
-#: includes/rest-api.php:536
+#: includes/rest-api.php:540
 msgid "mark as complete"
 msgstr "аткарылды деп белгилөө"
 
-#: includes/rest-api.php:537
+#: includes/rest-api.php:541
 msgid "No task created"
 msgstr "Тапшырма түзүлгөн жок"
 
-#: includes/rest-api.php:538
+#: includes/rest-api.php:542
 msgid "Reminder"
 msgstr "Эскертүү"
 
-#: includes/rest-api.php:539
+#: includes/rest-api.php:543
 msgid "No note set"
 msgstr "Эскертме коюлган жок"
 
-#: includes/rest-api.php:540
+#: includes/rest-api.php:544
 msgid "See all"
 msgstr "Баарын көрүү"
 
-#: includes/rest-api.php:541
+#: includes/rest-api.php:545
 msgid "more"
 msgstr "дагы"
 
-#: includes/rest-api.php:542
+#: includes/rest-api.php:546
 msgid "Less"
 msgstr "Азыраак"
-
-#: includes/template-admin.php:12
-msgid "Choose the default dashboard layout for new users."
-msgstr ""
-"Жаңы колдонуучулар үчүн демейки башкаруу панелинин жайгашуусун тандаңыз."
-
-#: includes/template-admin.php:16
-msgid "ACTIVE TILES"
-msgstr "АКТИВДҮҮ ПЛИТКАЛАР"
-
-#: includes/template-admin.php:34
-msgid "Hide"
-msgstr "Жашыруу"
-
-#: includes/template-admin.php:45
-msgid "HIDDEN TILES"
-msgstr "ЖАШЫРЫЛГАН ПЛИТКАЛАР"
-
-#: includes/template-admin.php:60
-msgid "Show"
-msgstr "Көрсөтүү"
 
 #: includes/template-parts/tile.php:27
 msgid "Back"
@@ -184,3 +166,19 @@ msgstr "Активдүү байланыштарыңыздагы этаптар"
 #: includes/tiles/seeker-path-progress/template.php:7
 msgid "No data to show yet. You have no active contacts"
 msgstr "Азырынча көрсөтө турган маалымат жок. Сизде активдүү байланыштар жок"
+
+#~ msgid "Choose the default dashboard layout for new users."
+#~ msgstr ""
+#~ "Жаңы колдонуучулар үчүн демейки башкаруу панелинин жайгашуусун тандаңыз."
+
+#~ msgid "ACTIVE TILES"
+#~ msgstr "АКТИВДҮҮ ПЛИТКАЛАР"
+
+#~ msgid "Hide"
+#~ msgstr "Жашыруу"
+
+#~ msgid "HIDDEN TILES"
+#~ msgstr "ЖАШЫРЫЛГАН ПЛИТКАЛАР"
+
+#~ msgid "Show"
+#~ msgstr "Көрсөтүү"

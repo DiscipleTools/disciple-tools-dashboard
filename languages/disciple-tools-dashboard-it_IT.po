@@ -3,9 +3,10 @@ msgstr ""
 "Project-Id-Version: Disciple Tools Plugins\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/disciple-tools-"
 "dashboard\n"
-"POT-Creation-Date: 2026-01-13T14:59:20+00:00\n"
-"PO-Revision-Date: 2023-11-25 10:48+0000\n"
-"Last-Translator: Kyle Koval <kyle.koval@gmail.com>\n"
+"POT-Creation-Date: 2026-12-11T10:15:40+00:00\n"
+"PO-Revision-Date: 2026-01-14 07:44+0000\n"
+"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
+"memory@weblate.org>\n"
 "Language-Team: Italian <https://translate.disciple.tools/projects/disciple-"
 "tools/disciple-tools-dashboard/it_IT/>\n"
 "Language: it_IT\n"
@@ -13,49 +14,53 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.2.1\n"
+"X-Generator: Weblate 5.15.1\n"
 
-#: disciple-tools-dashboard.php:217
+#: disciple-tools-dashboard.php:218
+msgid "Your Apps"
+msgstr "Le tue app"
+
+#: disciple-tools-dashboard.php:223
 msgid "Active Contacts"
 msgstr "Contatti attivi"
 
-#: disciple-tools-dashboard.php:218
+#: disciple-tools-dashboard.php:224
 msgid "Update Needed"
 msgstr "Aggiornamento necessario"
 
-#: disciple-tools-dashboard.php:219
+#: disciple-tools-dashboard.php:225
 msgid "Pending Contacts"
 msgstr "Contatti in sospeso"
 
-#: disciple-tools-dashboard.php:220
+#: disciple-tools-dashboard.php:226
 msgid "Contact Workload"
 msgstr "Contatta il carico di lavoro"
 
-#: disciple-tools-dashboard.php:221
+#: disciple-tools-dashboard.php:227
 msgid "Activity"
 msgstr "Attività"
 
-#: disciple-tools-dashboard.php:226
+#: disciple-tools-dashboard.php:232
 msgid "Faith Milestone Totals"
 msgstr "Totali pietra miliare di fede"
 
-#: disciple-tools-dashboard.php:230
+#: disciple-tools-dashboard.php:236
 msgid "Seeker Path Progress"
 msgstr "Progresso del percorso del cercatore"
 
-#: disciple-tools-dashboard.php:234
+#: disciple-tools-dashboard.php:240
 msgid "Personal Benchmarks"
 msgstr "Benchmark personali"
 
-#: disciple-tools-dashboard.php:238
+#: disciple-tools-dashboard.php:244
 msgid "Tasks"
 msgstr "Compiti"
 
-#: disciple-tools-dashboard.php:315 disciple-tools-dashboard.php:326
+#: disciple-tools-dashboard.php:320 disciple-tools-dashboard.php:331
 msgid "Whoah, partner!"
 msgstr "Whoah, partner!"
 
-#: disciple-tools-dashboard.php:338
+#: disciple-tools-dashboard.php:343
 msgid "Method does not exist."
 msgstr "Il metodo non esiste."
 
@@ -68,81 +73,61 @@ msgstr "Pannello di controllo"
 msgid "%s days since last update"
 msgstr "%s giorni dall'ultimo aggiornamento"
 
-#: includes/rest-api.php:529
+#: includes/rest-api.php:533
 msgid "Accept"
 msgstr "Accettare"
 
-#: includes/rest-api.php:530
+#: includes/rest-api.php:534
 msgid "Decline"
 msgstr "Rifiuta"
 
-#: includes/rest-api.php:531
+#: includes/rest-api.php:535
 msgid "# Contacts Assigned"
 msgstr "# Contatti assegnati"
 
-#: includes/rest-api.php:532
+#: includes/rest-api.php:536
 msgid "# First Meetings"
 msgstr "# Primi incontri"
 
-#: includes/rest-api.php:533
+#: includes/rest-api.php:537
 msgid "# Faith milestones"
 msgstr "# Pietre miliari della fede"
 
-#: includes/rest-api.php:534
+#: includes/rest-api.php:538
 msgid "Hurray! You are caught up."
 msgstr "Evviva! Sei in pari."
 
-#: includes/rest-api.php:535
+#: includes/rest-api.php:539
 msgid "remove"
 msgstr "rimuovere"
 
-#: includes/rest-api.php:536
+#: includes/rest-api.php:540
 msgid "mark as complete"
 msgstr "contrassegna come completo"
 
-#: includes/rest-api.php:537
+#: includes/rest-api.php:541
 msgid "No task created"
 msgstr "Nessuna attività creata"
 
-#: includes/rest-api.php:538
+#: includes/rest-api.php:542
 msgid "Reminder"
 msgstr "Promemoria"
 
-#: includes/rest-api.php:539
+#: includes/rest-api.php:543
 msgid "No note set"
 msgstr "Nessuna nota impostata"
 
-#: includes/rest-api.php:540
+#: includes/rest-api.php:544
 msgid "See all"
 msgstr "Vedi Tutto"
 
-#: includes/rest-api.php:541
+#: includes/rest-api.php:545
 msgid "more"
 msgstr "altro"
 
-#: includes/rest-api.php:542
+#: includes/rest-api.php:546
 msgid "Less"
 msgstr "Meno"
-
-#: includes/template-admin.php:12
-msgid "Choose the default dashboard layout for new users."
-msgstr "Scegli il layout predefinito della dashboard per i nuovi utenti."
-
-#: includes/template-admin.php:16
-msgid "ACTIVE TILES"
-msgstr "RIQUADRI ATTIVI"
-
-#: includes/template-admin.php:34
-msgid "Hide"
-msgstr "Nascondi"
-
-#: includes/template-admin.php:45
-msgid "HIDDEN TILES"
-msgstr "RIQUADRI NASCOSTI"
-
-#: includes/template-admin.php:60
-msgid "Show"
-msgstr "Mostra"
 
 #: includes/template-parts/tile.php:27
 msgid "Back"
@@ -179,3 +164,18 @@ msgstr "Pietre miliari sui tuoi contatti attivi"
 #: includes/tiles/seeker-path-progress/template.php:7
 msgid "No data to show yet. You have no active contacts"
 msgstr "Nessun dato da mostrare ancora. Non hai contatti attivi"
+
+#~ msgid "Choose the default dashboard layout for new users."
+#~ msgstr "Scegli il layout predefinito della dashboard per i nuovi utenti."
+
+#~ msgid "ACTIVE TILES"
+#~ msgstr "RIQUADRI ATTIVI"
+
+#~ msgid "Hide"
+#~ msgstr "Nascondi"
+
+#~ msgid "HIDDEN TILES"
+#~ msgstr "RIQUADRI NASCOSTI"
+
+#~ msgid "Show"
+#~ msgstr "Mostra"

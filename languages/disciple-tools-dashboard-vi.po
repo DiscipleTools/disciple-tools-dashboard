@@ -3,9 +3,10 @@ msgstr ""
 "Project-Id-Version: Disciple Tools Plugins\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/disciple-tools-"
 "dashboard\n"
-"POT-Creation-Date: 2026-01-13T14:59:20+00:00\n"
-"PO-Revision-Date: 2024-07-20 06:59+0000\n"
-"Last-Translator: Charlie Ritchie <ritchiecharlie@gmail.com>\n"
+"POT-Creation-Date: 2026-12-11T10:15:40+00:00\n"
+"PO-Revision-Date: 2026-01-14 07:44+0000\n"
+"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
+"memory@weblate.org>\n"
 "Language-Team: Vietnamese <https://translate.disciple.tools/projects/"
 "disciple-tools/disciple-tools-dashboard/vi/>\n"
 "Language: vi\n"
@@ -13,49 +14,53 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.6.2\n"
+"X-Generator: Weblate 5.15.1\n"
 
-#: disciple-tools-dashboard.php:217
+#: disciple-tools-dashboard.php:218
+msgid "Your Apps"
+msgstr "Ứng dụng Của bạn"
+
+#: disciple-tools-dashboard.php:223
 msgid "Active Contacts"
 msgstr "Liên hệ đang hoạt động"
 
-#: disciple-tools-dashboard.php:218
+#: disciple-tools-dashboard.php:224
 msgid "Update Needed"
 msgstr "Cần cập nhật"
 
-#: disciple-tools-dashboard.php:219
+#: disciple-tools-dashboard.php:225
 msgid "Pending Contacts"
 msgstr "Liên hệ đang chờ xử lý"
 
-#: disciple-tools-dashboard.php:220
+#: disciple-tools-dashboard.php:226
 msgid "Contact Workload"
 msgstr "Liên hệ với khối lượng công việc"
 
-#: disciple-tools-dashboard.php:221
+#: disciple-tools-dashboard.php:227
 msgid "Activity"
 msgstr "Hoạt động"
 
-#: disciple-tools-dashboard.php:226
+#: disciple-tools-dashboard.php:232
 msgid "Faith Milestone Totals"
 msgstr "Tổng số cột mốc niềm tin"
 
-#: disciple-tools-dashboard.php:230
+#: disciple-tools-dashboard.php:236
 msgid "Seeker Path Progress"
 msgstr "Tiến trình con đường tìm kiếm"
 
-#: disciple-tools-dashboard.php:234
+#: disciple-tools-dashboard.php:240
 msgid "Personal Benchmarks"
 msgstr "Điểm chuẩn cá nhân"
 
-#: disciple-tools-dashboard.php:238
+#: disciple-tools-dashboard.php:244
 msgid "Tasks"
 msgstr "Nhiệm vụ"
 
-#: disciple-tools-dashboard.php:315 disciple-tools-dashboard.php:326
+#: disciple-tools-dashboard.php:320 disciple-tools-dashboard.php:331
 msgid "Whoah, partner!"
 msgstr "Ôi, đối tác!"
 
-#: disciple-tools-dashboard.php:338
+#: disciple-tools-dashboard.php:343
 msgid "Method does not exist."
 msgstr "Phương pháp không tồn tại."
 
@@ -68,81 +73,61 @@ msgstr "bảng điều khiển"
 msgid "%s days since last update"
 msgstr "%s ngày kể từ lần cập nhật cuối cùng"
 
-#: includes/rest-api.php:529
+#: includes/rest-api.php:533
 msgid "Accept"
 msgstr "Chấp nhận"
 
-#: includes/rest-api.php:530
+#: includes/rest-api.php:534
 msgid "Decline"
 msgstr "Từ chối"
 
-#: includes/rest-api.php:531
+#: includes/rest-api.php:535
 msgid "# Contacts Assigned"
 msgstr "# Địa chỉ Liên hệ được Chỉ định"
 
-#: includes/rest-api.php:532
+#: includes/rest-api.php:536
 msgid "# First Meetings"
 msgstr "# Cuộc họp đầu tiên"
 
-#: includes/rest-api.php:533
+#: includes/rest-api.php:537
 msgid "# Faith milestones"
 msgstr "# Các cột mốc niềm tin"
 
-#: includes/rest-api.php:534
+#: includes/rest-api.php:538
 msgid "Hurray! You are caught up."
 msgstr "Hoan hô! Tất cả nhiệm vụ đã hoàn thành."
 
-#: includes/rest-api.php:535
+#: includes/rest-api.php:539
 msgid "remove"
 msgstr "xóa"
 
-#: includes/rest-api.php:536
+#: includes/rest-api.php:540
 msgid "mark as complete"
 msgstr "đánh dấu là hoàn thành"
 
-#: includes/rest-api.php:537
+#: includes/rest-api.php:541
 msgid "No task created"
 msgstr "Không có nhiệm vụ nào được tạo"
 
-#: includes/rest-api.php:538
+#: includes/rest-api.php:542
 msgid "Reminder"
 msgstr "Nhắc nhở"
 
-#: includes/rest-api.php:539
+#: includes/rest-api.php:543
 msgid "No note set"
 msgstr "Không có ghi chú nào được đặt"
 
-#: includes/rest-api.php:540
+#: includes/rest-api.php:544
 msgid "See all"
 msgstr "Xem Tất cả"
 
-#: includes/rest-api.php:541
+#: includes/rest-api.php:545
 msgid "more"
 msgstr "thêm"
 
-#: includes/rest-api.php:542
+#: includes/rest-api.php:546
 msgid "Less"
 msgstr "Ít hơn"
-
-#: includes/template-admin.php:12
-msgid "Choose the default dashboard layout for new users."
-msgstr "Chọn bố cục bảng điều khiển mặc định cho người dùng mới."
-
-#: includes/template-admin.php:16
-msgid "ACTIVE TILES"
-msgstr "Ô ĐANG HOẠT ĐỘNG"
-
-#: includes/template-admin.php:34
-msgid "Hide"
-msgstr "Ẩn"
-
-#: includes/template-admin.php:45
-msgid "HIDDEN TILES"
-msgstr "Ô ĐÃ ẨN"
-
-#: includes/template-admin.php:60
-msgid "Show"
-msgstr "Hiển thị"
 
 #: includes/template-parts/tile.php:27
 msgid "Back"
@@ -180,3 +165,18 @@ msgstr "Các mốc quan trọng trong danh bạ hoạt động của bạn"
 msgid "No data to show yet. You have no active contacts"
 msgstr ""
 "Không có dữ liệu nào để hiển thị. Bạn không có liên hệ nào đang hoạt động"
+
+#~ msgid "Choose the default dashboard layout for new users."
+#~ msgstr "Chọn bố cục bảng điều khiển mặc định cho người dùng mới."
+
+#~ msgid "ACTIVE TILES"
+#~ msgstr "Ô ĐANG HOẠT ĐỘNG"
+
+#~ msgid "Hide"
+#~ msgstr "Ẩn"
+
+#~ msgid "HIDDEN TILES"
+#~ msgstr "Ô ĐÃ ẨN"
+
+#~ msgid "Show"
+#~ msgstr "Hiển thị"
