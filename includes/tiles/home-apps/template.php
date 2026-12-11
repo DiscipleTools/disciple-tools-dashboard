@@ -20,8 +20,17 @@ if ( !class_exists( 'DT_Home_Apps' ) ) {
     return;
 }
 
-// Get apps via direct method call
-$apps = DT_Home_Apps::instance()->get_apps_for_frontend( 'app' );
+// Get the apps the current user may open. The Home Screen itself lists only the apps its roles and
+// permissions allow for the user (get_apps_for_user), so use the same list here. Older themes without
+// that method keep the previous behaviour.
+$home_apps_manager = DT_Home_Apps::instance();
+if ( method_exists( $home_apps_manager, 'get_apps_for_user' ) ) {
+    $apps = array_values( array_filter( (array) $home_apps_manager->get_apps_for_user( get_current_user_id() ), function ( $app ) {
+        return isset( $app['type'] ) && strtolower( trim( $app['type'] ) ) === 'app';
+    } ) );
+} else {
+    $apps = $home_apps_manager->get_apps_for_frontend( 'app' );
+}
 
 // Ensure apps is an array
 if ( !is_array( $apps ) ) {
