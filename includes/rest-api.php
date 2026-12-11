@@ -519,7 +519,8 @@ class DT_Dashboard_Plugin_Endpoints
             LIMIT 30
         ", $user_id, '%notification_sent%', '%task_complete%' ), ARRAY_A );
         foreach ( $task_results as &$task ) {
-            $task['value'] = maybe_unserialize( $task['meta_value'] );
+            $value = is_serialized( $task['meta_value'] ) ? unserialize( $task['meta_value'], [ 'allowed_classes' => false ] ) : $task['meta_value'];
+            $task['value'] = is_array( $value ) ? $value : $task['meta_value'];
         }
         return $task_results;
     }
