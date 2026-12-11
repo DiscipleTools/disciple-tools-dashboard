@@ -522,7 +522,10 @@ class DT_Dashboard_Plugin_Endpoints
             $value = is_serialized( $task['meta_value'] ) ? unserialize( $task['meta_value'], [ 'allowed_classes' => false ] ) : $task['meta_value'];
             $task['value'] = is_array( $value ) ? $value : $task['meta_value'];
         }
-        return $task_results;
+        unset( $task );
+        return array_values( array_filter( $task_results, function ( $task ) {
+            return DT_Posts::can_view( $task['post_type'], (int) $task['post_id'] );
+        } ) );
     }
 
     public static function translations() {
