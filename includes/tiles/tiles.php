@@ -72,6 +72,10 @@ class DT_Dashboard_Plugin_Tiles {
      * @param DT_Dashboard_Tile $tile
      */
     public function register( DT_Dashboard_Tile $tile ) {
+        // Handles are printed into ids, CSS selectors and inline handlers.
+        if ( !is_string( $tile->handle ) || !preg_match( '/^[A-Za-z0-9_\-]+$/', $tile->handle ) ) {
+            return;
+        }
         add_action( 'wp_enqueue_scripts', function () use ( $tile ) {
             // Tile scripts depend on handles registered only on the dashboard page.
             if ( strpos( dt_get_url_path(), 'dashboard' ) === false ) {
