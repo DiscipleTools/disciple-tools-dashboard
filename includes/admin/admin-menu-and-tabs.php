@@ -22,6 +22,7 @@ DT_Dashboard_Plugin_Menu::instance();
  */
 class DT_Dashboard_Plugin_Menu {
     public $token = 'dt_dashboard_plugin';
+    private $page_hook = '';
 
     private static $_instance = null;
 
@@ -50,8 +51,10 @@ class DT_Dashboard_Plugin_Menu {
     public function __construct() {
 
         add_action( 'admin_menu', [ $this, 'register_menu' ] );
-        add_action( 'admin_enqueue_scripts', function () {
-            $this->scripts();
+        add_action( 'admin_enqueue_scripts', function ( $hook ) {
+            if ( $hook === $this->page_hook ) {
+                $this->scripts();
+            }
         }, 1 );
     } // End __construct()
 
@@ -61,7 +64,7 @@ class DT_Dashboard_Plugin_Menu {
      * @since 0.1
      */
     public function register_menu() {
-        add_submenu_page( 'dt_extensions', __( 'Dashboard', 'dt_dashboard_plugin' ), __( 'Dashboard', 'dt_dashboard_plugin' ), 'manage_dt', $this->token, [ $this, 'content' ] );
+        $this->page_hook = add_submenu_page( 'dt_extensions', __( 'Dashboard', 'dt_dashboard_plugin' ), __( 'Dashboard', 'dt_dashboard_plugin' ), 'manage_dt', $this->token, [ $this, 'content' ] );
     }
 
     /**
@@ -76,12 +79,10 @@ class DT_Dashboard_Plugin_Menu {
             'root'  => esc_url_raw( rest_url() ) . 'dt-dashboard'
         ] );
         wp_enqueue_script( 'jquery' );
-        wp_register_script( 'jquery-ui', 'https://code.jquery.com/ui/1.12.1/jquery-ui.min.js', [ 'jquery' ], '1.12.1' );
-        wp_enqueue_script( 'jquery-ui' );
         wp_enqueue_script( 'dt-admin', DT_Dashboard_Plugin::path() . 'includes/admin.js', [
             'wp-api',
             'jquery',
-            'jquery-ui',
+            'jquery-ui-sortable',
         ], filemtime( DT_Dashboard_Plugin::dir() . 'includes/admin.js' ), true );
     }
 
