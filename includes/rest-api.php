@@ -99,7 +99,7 @@ class DT_Dashboard_Plugin_Endpoints
                 'methods'             => 'PUT',
                 'callback'            => [ $this, 'update_tile_sort' ],
                 'permission_callback' => function ( WP_REST_Request $request ) {
-                    return $this->has_permission();
+                    return $this->has_permission() && current_user_can( 'manage_dt' );
                 },
             ]
         );

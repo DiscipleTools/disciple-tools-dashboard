@@ -16,7 +16,7 @@ class DT_Dashboard_Plugin_User_Tiles extends DT_Dashboard_Plugin_Tiles
     }
 
     public function sort( $handles ) {
-        update_user_option( get_current_user_id(), static::CARD_SORT_OPTION, json_encode( $handles ) );
+        update_user_option( get_current_user_id(), static::CARD_SORT_OPTION, json_encode( static::sanitize_sort( $handles ) ) );
     }
 
     protected function get_tile_sort_option() {

@@ -124,9 +124,5 @@ class DT_Dashboard_Plugin_Menu {
             }
             $tiles->hide( sanitize_key( $_POST['hide_tile'] ) );
         }
-
-        if ( isset( $_POST['tile_sort'] ) ) {
-            $tiles->sort( sanitize_key( $_POST['tile_sort'] ) );
-        }
     }
 }
