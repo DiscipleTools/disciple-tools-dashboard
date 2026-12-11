@@ -341,7 +341,7 @@ window.dt_dashboard = {
       const lightSwitch = document.createElement('input')
       lightSwitch.type = 'checkbox'
       lightSwitch.checked = this.isActive(tile.handle)
-      menuItem.innerHTML = tile.label
+      menuItem.textContent = tile.label
       menuItem.appendChild(lightSwitch)
       new Switchery(lightSwitch, {
         color: '#4BAF50',

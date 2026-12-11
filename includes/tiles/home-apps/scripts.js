@@ -80,29 +80,6 @@
   }
 
   /**
-   * Escape URL for safe use in HTML onclick attribute
-   * Validates URL scheme and properly encodes it
-   *
-   * @param {string} url The URL to escape
-   * @return {string} Escaped URL or '#' if invalid
-   */
-  function escapeUrlForOnclick(url) {
-    // Validate URL first
-    if (!isValidUrl(url)) {
-      return '#';
-    }
-
-    // Use encodeURI for proper URL encoding, then escape for JavaScript string in HTML attribute
-    try {
-      const encoded = encodeURI(url);
-      return encoded.replace(/\\/g, '\\\\').replace(/'/g, "\\'").replace(/"/g, '\\"');
-    } catch (e) {
-      // If encoding fails, return safe fallback
-      return '#';
-    }
-  }
-
-  /**
    * Calculate how many cards can fit in the visible area
    */
   function calculateVisibleCards(wrapper) {
@@ -157,16 +134,8 @@
     // Always open apps in a new tab
     const appUrl = app.url || '#';
 
-    // Validate and escape URL to prevent XSS attacks
-    let onClickHandler = '';
-    const safeUrl = escapeUrlForOnclick(appUrl);
-    if (safeUrl === '#') {
-      // Disable click for invalid/empty URLs
-      onClickHandler = `onclick="return false;"`;
-    } else {
-      // Use validated and escaped URL
-      onClickHandler = `onclick="window.open('${safeUrl}', '_blank'); return false;"`;
-    }
+    // Only valid URLs get a data-url; renderApps binds the click handler
+    const urlAttr = isValidUrl(appUrl) ? `data-url="${window.lodash.escape(appUrl)}"` : '';
 
     // Determine icon display: image or icon class
     let iconHtml = '';
@@ -174,8 +143,8 @@
 
     if (isImageIcon) {
       // Render image icon
-      const safeIconUrl = (app.icon || '').replace(/"/g, '&quot;');
-      const safeTitle = trimmedTitle.replace(/"/g, '&quot;');
+      const safeIconUrl = window.lodash.escape(app.icon || '');
+      const safeTitle = window.lodash.escape(trimmedTitle);
       iconHtml = `<img src="${safeIconUrl}" alt="${safeTitle}" />`;
     } else {
       // Render icon class with color support
@@ -203,16 +172,16 @@
         iconColor = isDarkMode ? '#ffffff' : '#0a0a0a';
       }
 
-      const safeIcon = (app.icon || 'mdi mdi-apps').replace(/"/g, '&quot;');
+      const safeIcon = window.lodash.escape(app.icon || 'mdi mdi-apps');
       iconHtml = `<i class="${safeIcon}" style="color: ${iconColor};" data-has-custom-color="${hasCustomColor}"></i>`;
     }
 
-    const safeTitle = (trimmedTitle || '').replace(/"/g, '&quot;');
+    const safeTitle = window.lodash.escape(trimmedTitle || '');
     const hiddenClass = isHidden ? ' hidden' : '';
 
     return `
       <div class="app-card-wrapper${hiddenClass}">
-        <div class="app-card" ${onClickHandler} title="${safeTitle}">
+        <div class="app-card" ${urlAttr} title="${safeTitle}">
           <div class="app-icon">
             ${iconHtml}
           </div>
@@ -229,20 +198,17 @@
     // Validate URL and check if it's enabled
     const isEnabled = url && url !== null && url !== undefined && url !== '' && url !== 'null' && isValidUrl(url);
 
-    // Build click handler or disable card
-    let onClickHandler = '';
+    // Build click target or disable card
+    let urlAttr = '';
     let disabledClass = '';
     let tooltip = 'Show More';
 
     if (isEnabled) {
-      // Card is enabled - validate and escape URL to prevent XSS attacks
-      const safeUrl = escapeUrlForOnclick(url);
-      onClickHandler = `onclick="window.open('${safeUrl}', '_blank'); return false;"`;
+      urlAttr = `data-url="${window.lodash.escape(url)}"`;
     } else {
       // Card is disabled - no click handler, add disabled class
       disabledClass = ' disabled';
       tooltip = 'Please Activate Home Screen';
-      onClickHandler = `onclick="return false;"`;
     }
 
     // Use blue background and white icon (moved to CSS)
@@ -250,7 +216,7 @@
 
     return `
       <div class="app-card-wrapper show-more-wrapper">
-        <div class="app-card show-more-card${disabledClass}" ${onClickHandler} title="${tooltip}">
+        <div class="app-card show-more-card${disabledClass}" ${urlAttr} title="${tooltip}">
           <div class="app-icon">
             ${iconHtml}
           </div>
@@ -286,6 +252,10 @@
     }
 
     container.html(html);
+    container.find('.app-card[data-url]').on('click', function () {
+      window.open(this.dataset.url, '_blank', 'noopener');
+      return false;
+    });
   }
 })(window.jQuery);
 

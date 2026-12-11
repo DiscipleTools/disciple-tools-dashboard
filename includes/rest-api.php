@@ -99,7 +99,7 @@ class DT_Dashboard_Plugin_Endpoints
                 'methods'             => 'PUT',
                 'callback'            => [ $this, 'update_tile_sort' ],
                 'permission_callback' => function ( WP_REST_Request $request ) {
-                    return $this->has_permission();
+                    return $this->has_permission() && current_user_can( 'manage_dt' );
                 },
             ]
         );
@@ -519,9 +519,13 @@ class DT_Dashboard_Plugin_Endpoints
             LIMIT 30
         ", $user_id, '%notification_sent%', '%task_complete%' ), ARRAY_A );
         foreach ( $task_results as &$task ) {
-            $task['value'] = maybe_unserialize( $task['meta_value'] );
+            $value = is_serialized( $task['meta_value'] ) ? unserialize( $task['meta_value'], [ 'allowed_classes' => false ] ) : $task['meta_value'];
+            $task['value'] = is_array( $value ) ? $value : $task['meta_value'];
         }
-        return $task_results;
+        unset( $task );
+        return array_values( array_filter( $task_results, function ( $task ) {
+            return DT_Posts::can_view( $task['post_type'], (int) $task['post_id'] );
+        } ) );
     }
 
     public static function translations() {
@@ -548,6 +552,10 @@ class DT_Dashboard_Plugin_Endpoints
         $body = $request->get_json_params();
         $user = wp_get_current_user();
         if ( !empty( $body['workload_status'] ) ) {
+            $options = Disciple_Tools_Users::get_users_fields()['workload_status']['options'] ?? [];
+            if ( !is_string( $body['workload_status'] ) || !isset( $options[ $body['workload_status'] ] ) ) {
+                return new WP_Error( __FUNCTION__, 'Invalid workload status', [ 'status' => 400 ] );
+            }
             update_user_option( $user->ID, 'workload_status', $body['workload_status'] );
         }
 
@@ -597,6 +605,11 @@ class DT_Dashboard_Plugin_Endpoints
     public function get_tile( WP_REST_Request $request ) {
         $tiles = new DT_Dashboard_Plugin_Tiles();
         $params = $request->get_query_params();
-        return $tiles->find( $params['tile_handle'] )->to_json();
+        $handle = $params['tile_handle'] ?? '';
+        $all = $tiles->all();
+        if ( !is_string( $handle ) || !isset( $all[ $handle ] ) ) {
+            return new WP_Error( __FUNCTION__, 'Tile not found', [ 'status' => 404 ] );
+        }
+        return $all[ $handle ]->to_json();
     }
 }

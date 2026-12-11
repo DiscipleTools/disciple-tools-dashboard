@@ -72,6 +72,10 @@ class DT_Dashboard_Plugin_Tiles {
      * @param DT_Dashboard_Tile $tile
      */
     public function register( DT_Dashboard_Tile $tile ) {
+        // Handles are printed into ids, CSS selectors and inline handlers.
+        if ( !is_string( $tile->handle ) || !preg_match( '/^[A-Za-z0-9_\-]+$/', $tile->handle ) ) {
+            return;
+        }
         add_action( 'wp_enqueue_scripts', function () use ( $tile ) {
             // Tile scripts depend on handles registered only on the dashboard page.
             if ( strpos( dt_get_url_path(), 'dashboard' ) === false ) {
@@ -131,7 +135,21 @@ class DT_Dashboard_Plugin_Tiles {
      * @param $handle
      */
     public function sort( $handles ) {
-        update_option( static::CARD_SORT_OPTION, json_encode( $handles ) );
+        update_option( static::CARD_SORT_OPTION, json_encode( static::sanitize_sort( $handles ) ) );
+    }
+
+    /**
+     * Keep only handle-like strings from a submitted sort order.
+     * @param $handles
+     * @return array
+     */
+    public static function sanitize_sort( $handles ) {
+        if ( !is_array( $handles ) ) {
+            return [];
+        }
+        return array_values( array_filter( $handles, function ( $handle ) {
+            return is_string( $handle ) && preg_match( '/^[A-Za-z0-9_\-]+$/', $handle );
+        } ) );
     }
 
     /**
@@ -164,7 +182,8 @@ class DT_Dashboard_Plugin_Tiles {
         if ( !$sort ) {
             $sort = json_encode( [] );
         }
-        return json_decode( $sort, true );
+        $sort = json_decode( $sort, true );
+        return is_array( $sort ) ? $sort : [];
     }
 
     /**
