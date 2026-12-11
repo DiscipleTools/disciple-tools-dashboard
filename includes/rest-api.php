@@ -552,6 +552,10 @@ class DT_Dashboard_Plugin_Endpoints
         $body = $request->get_json_params();
         $user = wp_get_current_user();
         if ( !empty( $body['workload_status'] ) ) {
+            $options = Disciple_Tools_Users::get_users_fields()['workload_status']['options'] ?? [];
+            if ( !is_string( $body['workload_status'] ) || !isset( $options[ $body['workload_status'] ] ) ) {
+                return new WP_Error( __FUNCTION__, 'Invalid workload status', [ 'status' => 400 ] );
+            }
             update_user_option( $user->ID, 'workload_status', $body['workload_status'] );
         }
 
