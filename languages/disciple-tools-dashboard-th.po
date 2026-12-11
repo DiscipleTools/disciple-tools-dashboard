@@ -3,9 +3,10 @@ msgstr ""
 "Project-Id-Version: Disciple Tools Plugins\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/disciple-tools-"
 "dashboard\n"
-"POT-Creation-Date: 2026-01-13T14:59:20+00:00\n"
-"PO-Revision-Date: 2022-11-09 08:32+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"POT-Creation-Date: 2026-12-11T10:15:40+00:00\n"
+"PO-Revision-Date: 2026-01-14 07:44+0000\n"
+"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
+"memory@weblate.org>\n"
 "Language-Team: Thai <https://translate.disciple.tools/projects/disciple-"
 "tools/disciple-tools-dashboard/th/>\n"
 "Language: th\n"
@@ -13,49 +14,53 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 4.14.1\n"
+"X-Generator: Weblate 5.15.1\n"
 
-#: disciple-tools-dashboard.php:217
+#: disciple-tools-dashboard.php:218
+msgid "Your Apps"
+msgstr "แอปของคุณ"
+
+#: disciple-tools-dashboard.php:223
 msgid "Active Contacts"
 msgstr "ผู้ติดต่อที่ใช้งานอยู่"
 
-#: disciple-tools-dashboard.php:218
+#: disciple-tools-dashboard.php:224
 msgid "Update Needed"
 msgstr "จำเป็นต้องอัปเดต"
 
-#: disciple-tools-dashboard.php:219
+#: disciple-tools-dashboard.php:225
 msgid "Pending Contacts"
 msgstr "ผู้ติดต่อที่รอดำเนินการ"
 
-#: disciple-tools-dashboard.php:220
+#: disciple-tools-dashboard.php:226
 msgid "Contact Workload"
 msgstr "ติดต่อภาระงาน"
 
-#: disciple-tools-dashboard.php:221
+#: disciple-tools-dashboard.php:227
 msgid "Activity"
 msgstr "กิจกรรม"
 
-#: disciple-tools-dashboard.php:226
+#: disciple-tools-dashboard.php:232
 msgid "Faith Milestone Totals"
 msgstr "ผลรวมแห่งศรัทธา"
 
-#: disciple-tools-dashboard.php:230
+#: disciple-tools-dashboard.php:236
 msgid "Seeker Path Progress"
 msgstr "ผู้แสวงหาเส้นทางก้าวหน้า"
 
-#: disciple-tools-dashboard.php:234
+#: disciple-tools-dashboard.php:240
 msgid "Personal Benchmarks"
 msgstr "เกณฑ์มาตรฐานส่วนบุคคล"
 
-#: disciple-tools-dashboard.php:238
+#: disciple-tools-dashboard.php:244
 msgid "Tasks"
 msgstr "งาน"
 
-#: disciple-tools-dashboard.php:315 disciple-tools-dashboard.php:326
+#: disciple-tools-dashboard.php:320 disciple-tools-dashboard.php:331
 msgid "Whoah, partner!"
 msgstr "โอ้พันธมิตร!"
 
-#: disciple-tools-dashboard.php:338
+#: disciple-tools-dashboard.php:343
 msgid "Method does not exist."
 msgstr "ไม่มีเมธอด"
 
@@ -68,81 +73,61 @@ msgstr "แผงควบคุม"
 msgid "%s days since last update"
 msgstr "%s วันนับตั้งแต่การอัปเดตครั้งล่าสุด"
 
-#: includes/rest-api.php:529
+#: includes/rest-api.php:533
 msgid "Accept"
 msgstr "ยอมรับ"
 
-#: includes/rest-api.php:530
+#: includes/rest-api.php:534
 msgid "Decline"
 msgstr "ปฏิเสธ"
 
-#: includes/rest-api.php:531
+#: includes/rest-api.php:535
 msgid "# Contacts Assigned"
 msgstr "# ผู้ติดต่อที่ได้รับมอบหมาย"
 
-#: includes/rest-api.php:532
+#: includes/rest-api.php:536
 msgid "# First Meetings"
 msgstr "# การพบกันครั้งแรก"
 
-#: includes/rest-api.php:533
+#: includes/rest-api.php:537
 msgid "# Faith milestones"
 msgstr "# เหตุการณ์สำคัญทางศรัทธา"
 
-#: includes/rest-api.php:534
+#: includes/rest-api.php:538
 msgid "Hurray! You are caught up."
 msgstr "เย่! งานทั้งหมดเสร็จแล้ว"
 
-#: includes/rest-api.php:535
+#: includes/rest-api.php:539
 msgid "remove"
 msgstr "ลบ"
 
-#: includes/rest-api.php:536
+#: includes/rest-api.php:540
 msgid "mark as complete"
 msgstr "ทำเครื่องหมายว่าเสร็จสมบูรณ์"
 
-#: includes/rest-api.php:537
+#: includes/rest-api.php:541
 msgid "No task created"
 msgstr "ไม่มีการสร้างงาน"
 
-#: includes/rest-api.php:538
+#: includes/rest-api.php:542
 msgid "Reminder"
 msgstr "การแจ้งเตือน"
 
-#: includes/rest-api.php:539
+#: includes/rest-api.php:543
 msgid "No note set"
 msgstr "ไม่ได้ตั้งค่าหมายเหตุ"
 
-#: includes/rest-api.php:540
+#: includes/rest-api.php:544
 msgid "See all"
 msgstr "ดูทั้งหมด"
 
-#: includes/rest-api.php:541
+#: includes/rest-api.php:545
 msgid "more"
 msgstr "เพิ่มเติม"
 
-#: includes/rest-api.php:542
+#: includes/rest-api.php:546
 msgid "Less"
 msgstr "น้อยลง"
-
-#: includes/template-admin.php:12
-msgid "Choose the default dashboard layout for new users."
-msgstr "เลือกเลย์เอาต์แดชบอร์ดเริ่มต้นสำหรับผู้ใช้ใหม่"
-
-#: includes/template-admin.php:16
-msgid "ACTIVE TILES"
-msgstr "ไทล์ที่ใช้งานอยู่"
-
-#: includes/template-admin.php:34
-msgid "Hide"
-msgstr "ซ่อน"
-
-#: includes/template-admin.php:45
-msgid "HIDDEN TILES"
-msgstr "ไทล์ที่ซ่อนอยู่"
-
-#: includes/template-admin.php:60
-msgid "Show"
-msgstr "แสดง"
 
 #: includes/template-parts/tile.php:27
 msgid "Back"
@@ -177,3 +162,18 @@ msgstr "เหตุการณ์สำคัญในผู้ติดต่
 #: includes/tiles/seeker-path-progress/template.php:7
 msgid "No data to show yet. You have no active contacts"
 msgstr "ยังไม่มีข้อมูลที่จะแสดง คุณไม่มีผู้ติดต่อที่ใช้งานอยู่"
+
+#~ msgid "Choose the default dashboard layout for new users."
+#~ msgstr "เลือกเลย์เอาต์แดชบอร์ดเริ่มต้นสำหรับผู้ใช้ใหม่"
+
+#~ msgid "ACTIVE TILES"
+#~ msgstr "ไทล์ที่ใช้งานอยู่"
+
+#~ msgid "Hide"
+#~ msgstr "ซ่อน"
+
+#~ msgid "HIDDEN TILES"
+#~ msgstr "ไทล์ที่ซ่อนอยู่"
+
+#~ msgid "Show"
+#~ msgstr "แสดง"
