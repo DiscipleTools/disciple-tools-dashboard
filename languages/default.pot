@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-03T09:19:27+00:00\n"
-"Project-Id-Version: Disciple.Tools - Dashboard 1.5.2\n"
+"POT-Creation-Date: 2026-12-11T10:15:40+00:00\n"
+"Project-Id-Version: Disciple.Tools - Dashboard 1.5.3\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/disciple-tools-dashboard\n"
 "X-Domain: disciple-tools-dashboard\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -72,59 +72,59 @@ msgstr ""
 msgid "%s days since last update"
 msgstr ""
 
-#: includes/rest-api.php:529
+#: includes/rest-api.php:533
 msgid "Accept"
 msgstr ""
 
-#: includes/rest-api.php:530
+#: includes/rest-api.php:534
 msgid "Decline"
 msgstr ""
 
-#: includes/rest-api.php:531
+#: includes/rest-api.php:535
 msgid "# Contacts Assigned"
 msgstr ""
 
-#: includes/rest-api.php:532
+#: includes/rest-api.php:536
 msgid "# First Meetings"
 msgstr ""
 
-#: includes/rest-api.php:533
+#: includes/rest-api.php:537
 msgid "# Faith milestones"
 msgstr ""
 
-#: includes/rest-api.php:534
+#: includes/rest-api.php:538
 msgid "Hurray! You are caught up."
 msgstr ""
 
-#: includes/rest-api.php:535
+#: includes/rest-api.php:539
 msgid "remove"
 msgstr ""
 
-#: includes/rest-api.php:536
+#: includes/rest-api.php:540
 msgid "mark as complete"
 msgstr ""
 
-#: includes/rest-api.php:537
+#: includes/rest-api.php:541
 msgid "No task created"
 msgstr ""
 
-#: includes/rest-api.php:538
+#: includes/rest-api.php:542
 msgid "Reminder"
 msgstr ""
 
-#: includes/rest-api.php:539
+#: includes/rest-api.php:543
 msgid "No note set"
 msgstr ""
 
-#: includes/rest-api.php:540
+#: includes/rest-api.php:544
 msgid "See all"
 msgstr ""
 
-#: includes/rest-api.php:541
+#: includes/rest-api.php:545
 msgid "more"
 msgstr ""
 
-#: includes/rest-api.php:542
+#: includes/rest-api.php:546
 msgid "Less"
 msgstr ""
 
