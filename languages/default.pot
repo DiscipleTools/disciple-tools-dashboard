@@ -8,58 +8,58 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-11T10:15:40+00:00\n"
-"Project-Id-Version: Disciple.Tools - Dashboard 1.5.3\n"
+"POT-Creation-Date: 2026-12-22T12:36:07+00:00\n"
+"Project-Id-Version: Disciple.Tools - Dashboard 1.5.4\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/disciple-tools-dashboard\n"
 "X-Domain: disciple-tools-dashboard\n"
 "X-Generator: WP-CLI 3.0.1\n"
 
-#: disciple-tools-dashboard.php:218
+#: disciple-tools-dashboard.php:220
 msgid "Your Apps"
 msgstr ""
 
-#: disciple-tools-dashboard.php:223
+#: disciple-tools-dashboard.php:225
 msgid "Active Contacts"
 msgstr ""
 
-#: disciple-tools-dashboard.php:224
+#: disciple-tools-dashboard.php:226
 msgid "Update Needed"
 msgstr ""
 
-#: disciple-tools-dashboard.php:225
+#: disciple-tools-dashboard.php:227
 msgid "Pending Contacts"
 msgstr ""
 
-#: disciple-tools-dashboard.php:226
+#: disciple-tools-dashboard.php:228
 msgid "Contact Workload"
 msgstr ""
 
-#: disciple-tools-dashboard.php:227
+#: disciple-tools-dashboard.php:229
 msgid "Activity"
 msgstr ""
 
-#: disciple-tools-dashboard.php:232
+#: disciple-tools-dashboard.php:234
 msgid "Faith Milestone Totals"
 msgstr ""
 
-#: disciple-tools-dashboard.php:236
+#: disciple-tools-dashboard.php:238
 msgid "Seeker Path Progress"
 msgstr ""
 
-#: disciple-tools-dashboard.php:240
+#: disciple-tools-dashboard.php:242
 msgid "Personal Benchmarks"
 msgstr ""
 
-#: disciple-tools-dashboard.php:244
+#: disciple-tools-dashboard.php:246
 msgid "Tasks"
 msgstr ""
 
-#: disciple-tools-dashboard.php:320
-#: disciple-tools-dashboard.php:331
+#: disciple-tools-dashboard.php:322
+#: disciple-tools-dashboard.php:333
 msgid "Whoah, partner!"
 msgstr ""
 
-#: disciple-tools-dashboard.php:343
+#: disciple-tools-dashboard.php:345
 msgid "Method does not exist."
 msgstr ""
 
